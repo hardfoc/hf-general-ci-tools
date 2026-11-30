@@ -17,12 +17,12 @@ dependencies = [
   "mkdocs-awesome-nav==3.3.0",
   "pymdown-extensions==12.3",
   "mike==2.2.0",
-  "PyYAML==6.0.3",
+  "PyYAML==6.0.4",
 ]
 
 [project.optional-dependencies]
 # Screenshots of the built site at phone and desktop widths (CI quality job, or locally).
-screenshots = ["playwright==1.64.1"]
+screenshots = ["playwright==1.65.2"]
 
 [project.scripts]
 hardfoc-docs = "hardfoc_mkdocs_theme.cli:main"
