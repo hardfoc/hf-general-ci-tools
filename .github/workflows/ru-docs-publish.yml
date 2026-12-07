@@ -395,7 +395,7 @@ jobs:
 
       - name: Setup Node.js for quality tools
         if: ${{ inputs.run_markdown_lint == true || inputs.run_spell_check == true }}
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
         with:
           node-version: '20'
 
@@ -867,14 +867,14 @@ jobs:
       # =============================================================================
       - name: Setup Ruby (bundler cache)
         if: ${{ inputs.jekyll_enabled == true }}
-        uses: ruby/setup-ruby@de492cf36cbab201753d720ce4f4e336cd688c94  # v1.336.0
+        uses: ruby/setup-ruby@dded702b094698505298fa97dd589e6cd7f0db38  # v1.347.0
         with:
           ruby-version: '3.2'
           bundler-cache: true
 
       - name: Setup Node.js
         if: ${{ inputs.run_markdown_lint == true || inputs.run_spell_check == true || inputs.jekyll_enabled == true }}
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
         with:
           node-version: '20'
 
